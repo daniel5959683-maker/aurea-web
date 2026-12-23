@@ -65,8 +65,7 @@ Busca y reemplaza en los 5 archivos HTML:
 
 - `Aurea` → nombre real de la marca
 - `Red de Salud Estética` → descriptor (`Red de salud estética` en la cabecera y el pie)
-- `+591 712 34567` → teléfono real de la central en Bolivia (aparece también en `tel:+59171234567` y en el JSON-LD de Inicio)
-- `+591 762 54867` → número real de WhatsApp (aparece en el texto «WhatsApp: …» de `contacto.html` y en los enlaces `wa.me/59176254867` de las 5 páginas)
+- `+591 762 54867` → teléfono y WhatsApp reales de la central en Bolivia (aparece en los textos, en `tel:+59176254867`, en `wa.me/59176254867`, en el campo teléfono del formulario y en el JSON-LD de Inicio)
 - `hola@aureaestetica.bo` → email real
 - `aureaestetica.bo` → dominio real (metadatos y JSON-LD de Inicio)
 - `Atención en Bolivia y Sudamérica` → cobertura real (es un texto de ejemplo: ajústalo a los países donde queráis atender)
