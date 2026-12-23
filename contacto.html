@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Aurea Red de Salud Estética</title>
+  <meta name="description" content="Pide orientación gratuita en Aurea: cuéntanos qué tratamiento te interesa y en qué ciudad y país estás, y te asignamos al profesional cualificado adecuado. Profesionales en Bolivia y atención a pacientes de toda Sudamérica.">
+  <meta name="theme-color" content="#faf7f2">
+  <meta property="og:title" content="Contacto | Aurea">
+  <meta property="og:description" content="Pide orientación sin compromiso. Te escuchamos, resolvemos tus dudas y te asignamos al profesional cualificado adecuado para tu tratamiento.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">
+          <span class="logo-name">Aurea</span>
+          <span class="logo-sub">Red de salud estética</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="especialidades.html">Especialidades</a></li>
+          <li><a class="nav-link" href="tratamientos.html">Tratamientos</a></li>
+          <li><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav-link" href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav-cta" href="contacto.html#reservar">Pedir orientación</a>
+      </nav>
+
+      <a class="btn btn--primary btn--sm header-cta" href="contacto.html#reservar">Pedir orientación</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero--center">
+      <div class="page-hero-bg">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="" width="1600" height="900" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+      </div>
+      <div class="container">
+        <p class="eyebrow">Contacto</p>
+        <h1>Hablemos con calma</h1>
+        <p>Cuéntanos qué te preocupa y en qué ciudad y país estás. La central te orienta sin compromiso y te asigna al profesional cualificado más adecuado para tu tratamiento, estés en Bolivia o en cualquier país de Sudamérica. Te respondemos en menos de 24 horas laborables.</p>
+        <nav class="breadcrumb" aria-label="Migas de pan">
+          <a href="index.html">Inicio</a><span>/</span><span>Contacto</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="form-card reveal" id="reservar">
+          <h2>Pide tu orientación</h2>
+          <p class="form-intro">Cuéntanos un poco sobre ti, dónde estás y qué te gustaría mejorar. No hace falta que sepas el nombre del tratamiento: la central te escucha, te orienta y te asigna al profesional adecuado para tu caso. Los campos marcados con <span aria-hidden="true">*</span> son obligatorios.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="nombre">Nombre y apellidos <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" required>
+                <span class="field-error">Escribe tu nombre (mínimo 2 letras).</span>
+              </div>
+
+              <div class="field">
+                <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" required>
+                <span class="field-error">Introduce un email válido.</span>
+              </div>
+
+              <div class="field">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="+591 712 34567">
+                <span class="field-error">Revisa el teléfono: debe tener al menos 7 números.</span>
+              </div>
+
+              <div class="field">
+                <label for="ubicacion">Ciudad y país <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="ubicacion" name="ubicacion" autocomplete="address-level2" placeholder="Por ejemplo: Santa Cruz de la Sierra, Bolivia" required>
+                <span class="field-error">Dinos tu ciudad y país para asignarte al profesional más adecuado.</span>
+              </div>
+
+              <div class="field field--full">
+                <label for="interes">Me interesa <span class="req" aria-hidden="true">*</span></label>
+                <select id="interes" name="interes" required>
+                  <option value="">Selecciona un área</option>
+                  <option value="medicina-estetica">Medicina estética</option>
+                  <option value="dermatologia">Dermatología estética</option>
+                  <option value="cirugia">Cirugía plástica</option>
+                  <option value="capilar">Tricología y cabello</option>
+                  <option value="nutricion">Nutrición y bienestar</option>
+                  <option value="aparatologia">Aparatología y láser</option>
+                  <option value="no-lo-se">No lo sé, necesito orientación</option>
+                </select>
+                <span class="field-error">Elige un área o marca «No lo sé».</span>
+              </div>
+
+              <div class="field field--full">
+                <label for="mensaje">Cuéntanos qué necesitas <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="mensaje" name="mensaje" placeholder="Por ejemplo: me gustaría mejorar las manchas del rostro o entender qué opciones tengo para la flacidez." required></textarea>
+                <span class="field-error">Cuéntanos un poco más (mínimo 10 caracteres).</span>
+              </div>
+
+              <div class="field field--full">
+                <label class="checkbox" for="privacidad">
+                  <input type="checkbox" id="privacidad" name="privacidad" required>
+                  <span>He leído y acepto la política de privacidad y el tratamiento de mis datos para gestionar mi consulta.</span>
+                </label>
+                <span class="field-error">Debes aceptar la política de privacidad.</span>
+              </div>
+            </div>
+
+            <div class="form-foot">
+              <button class="btn btn--primary" type="submit">Enviar solicitud</button>
+              <p class="form-legal">No compartimos tus datos con terceros. Puedes darte de baja cuando quieras.</p>
+            </div>
+
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <p><strong>Gracias, hemos recibido tu solicitud.</strong> La central se pondrá en contacto contigo en menos de 24 horas laborables para orientarte y asignarte al profesional adecuado. Si lo prefieres, también puedes escribirnos por WhatsApp.</p>
+            </div>
+          </form>
+          <!-- Nota para desarrollo: el formulario es una demo visual (no envía datos).
+               Para recibir envíos reales, conecta el action a Formspree, Netlify Forms o tu API.
+               Campos que llegan por URL desde las fichas de tratamiento: ?interes=<categoria>&tratamiento=<nombre> -->
+        </div>
+
+        <aside class="contact-aside">
+          <div class="info-card reveal" data-delay="1">
+            <h3>Central de atención</h3>
+            <ul class="info-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v2.5a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 3.7 2 2 0 0 1 4.1 1.5h2.5a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.7 9.2a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+                <a href="tel:+59171234567">+591 712 34567</a>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                <a href="mailto:hola@aureaestetica.bo">hola@aureaestetica.bo</a>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.3A10 10 0 1 0 12 2z"/></svg>
+                <a href="https://wa.me/59171234567" target="_blank" rel="noopener">WhatsApp: +591 712 34567</a>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                <span>Atención en Bolivia y Sudamérica</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-card reveal" data-delay="2">
+            <h3>Horario</h3>
+            <ul class="hours">
+              <li><span>Lunes a viernes</span><strong>9:00 – 20:00</strong></li>
+              <li><span>Sábado</span><strong>10:00 – 14:00</strong></li>
+              <li><span>Domingo y festivos</span><strong>Cerrado</strong></li>
+            </ul>
+          </div>
+
+          <div class="info-card reveal" data-delay="3">
+            <h3>Qué pasa después</h3>
+            <ul class="info-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.9-.9L3 21l1.9-4.6A8.4 8.4 0 1 1 21 11.5z"/></svg>
+                <span><strong>Te escuchamos.</strong> Nos cuentas qué te preocupa, sin tecnicismos y sin compromiso.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+                <span><strong>Te orientamos.</strong> Resolvemos tus dudas y te explicamos qué opciones encajan contigo.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3.2"/><path d="M5 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg>
+                <span><strong>Te asignamos un profesional.</strong> Te ponemos en contacto con el especialista cualificado adecuado para tu caso y tu zona.</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <div class="container">
+        <div class="coverage-wrap reveal">
+          <div class="section-head section-head--center">
+            <p class="eyebrow">Cobertura</p>
+            <h2 class="section-title">Atención estés donde estés</h2>
+            <p class="section-lead">Nuestros profesionales están en Bolivia y atendemos a pacientes de todo el continente. Dinos tu ciudad y país y te asignamos al especialista más adecuado para tu caso.</p>
+          </div>
+          <div class="cert-strip">
+            <div class="cert-item">
+              <strong>Consulta presencial</strong>
+              Si estás en Bolivia, te asignamos al profesional más cercano a tu ciudad.
+            </div>
+            <div class="cert-item">
+              <strong>Consulta online</strong>
+              Si vives en otro país de Sudamérica, la valoración y el seguimiento pueden hacerse por videollamada.
+            </div>
+            <div class="cert-item">
+              <strong>Bolivia y Sudamérica</strong>
+              Nuestra red de especialistas está en Bolivia y atiende a pacientes de toda la región.
+            </div>
+            <div class="cert-item">
+              <strong>Sin coste</strong>
+              Pedir orientación es gratuito y no te compromete a nada.
+            </div>
+          </div>
+        </div>
+        <p class="contact-note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+          <span>Si vives fuera de Bolivia o en una ciudad pequeña, no te preocupes: buscamos igualmente al profesional adecuado para tu caso y, si hace falta, te proponemos la modalidad online.</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <span class="logo-text">
+              <span class="logo-name">Aurea</span>
+              <span class="logo-sub">Red de salud estética</span>
+            </span>
+          </a>
+          <p>El punto de encuentro entre pacientes y profesionales cualificados de la salud estética. Te orientamos y te asignamos al especialista adecuado.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram de Aurea">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook de Aurea">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.6l.4-3h-3V9.1c0-.9.3-1.5 1.6-1.5h1.5V4.9c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4V11H8v3h2.4v7h3.1z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Explora</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="especialidades.html">Especialidades</a></li>
+            <li><a href="tratamientos.html">Tratamientos</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Especialidades</h3>
+          <ul class="footer-links">
+            <li><a href="tratamientos.html?filtro=medicina-estetica">Medicina estética</a></li>
+            <li><a href="tratamientos.html?filtro=dermatologia">Dermatología estética</a></li>
+            <li><a href="tratamientos.html?filtro=cirugia">Cirugía plástica</a></li>
+            <li><a href="tratamientos.html?filtro=capilar">Tricología y cabello</a></li>
+            <li><a href="tratamientos.html?filtro=nutricion">Nutrición y bienestar</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Central de atención</h3>
+          <ul class="footer-contact">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <span>Atención en Bolivia y Sudamérica</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v2.5a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 3.7 2 2 0 0 1 4.1 1.5h2.5a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.7 9.2a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              <a href="tel:+59171234567">+591 712 34567</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <a href="mailto:hola@aureaestetica.bo">hola@aureaestetica.bo</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>L-V 9:00–20:00 · Sáb 10:00–14:00</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Aurea Red de Salud Estética. Todos los derechos reservados.</p>
+        <p class="footer-legal">
+          <a href="#">Aviso legal</a>
+          <a href="#">Política de privacidad</a>
+          <a href="#">Cookies</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/59171234567" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.3A10 10 0 1 0 12 2z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

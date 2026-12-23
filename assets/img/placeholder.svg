@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Imagen de ejemplo de la clínica">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F1EAE0"/>
+      <stop offset="1" stop-color="#DCCFBD"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <circle cx="400" cy="450" r="92" fill="none" stroke="#2F5D7C" stroke-width="2"/>
+  <path d="M400 392l46 108h-26l-9-24h-22l-9 24h-26l46-108zm0 32l-9 26h18l-9-26z" fill="#2F5D7C"/>
+  <text x="400" y="630" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#1F4763" letter-spacing="8">AUREA</text>
+  <text x="400" y="668" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#5F6B75" letter-spacing="4">CLÍNICA DE SALUD ESTÉTICA</text>
+</svg>

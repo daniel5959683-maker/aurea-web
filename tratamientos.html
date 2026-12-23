@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tratamientos | Aurea Red de Salud Estética</title>
+  <meta name="description" content="Catálogo de 20 tratamientos estéticos y de salud explicados en palabras sencillas: faciales, corporales, inyectables, láser, cabello y cirugía. Abre cada ficha y solicita un profesional cualificado.">
+  <meta name="theme-color" content="#faf7f2">
+  <meta property="og:title" content="Tratamientos | Aurea">
+  <meta property="og:description" content="Descubre qué hace cada tratamiento, cuánto dura y qué puedes esperar, sin tecnicismos. Y solicita que te asignemos un profesional cualificado.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">
+          <span class="logo-name">Aurea</span>
+          <span class="logo-sub">Red de salud estética</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="especialidades.html">Especialidades</a></li>
+          <li><a class="nav-link" href="tratamientos.html" aria-current="page">Tratamientos</a></li>
+          <li><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav-cta" href="contacto.html#reservar">Pedir orientación</a>
+      </nav>
+
+      <a class="btn btn--primary btn--sm header-cta" href="contacto.html#reservar">Pedir orientación</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero--center">
+      <div class="page-hero-bg">
+        <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="" width="1600" height="900" onerror="this.onerror=null;this.src='assets/img/placeholder.svg'">
+      </div>
+      <div class="container">
+        <p class="eyebrow">Tratamientos</p>
+        <h1>Entiende qué te vas a hacer</h1>
+        <p>Aquí tienes los tratamientos de nuestra red contados como se los contaríamos a un amigo: qué hacen, cuánto duran y qué puedes esperar después. Cuando encuentres el que te interesa, abre su ficha y solicita un profesional: la central te asigna al especialista adecuado.</p>
+        <nav class="breadcrumb" aria-label="Migas de pan">
+          <a href="index.html">Inicio</a><span>/</span><span>Tratamientos</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="page-intro reveal">
+          <p>Puedes filtrar por área para encontrar lo que buscas y abrir la ficha de cada tratamiento para ver qué puedes esperar. Si algo no está o no sabes cuál elegir, pulsa <strong>Solicitar un profesional</strong> en la ficha o escríbenos: la central te orienta y te asigna al especialista adecuado, sin compromiso.</p>
+        </div>
+
+        <h2 class="visually-hidden">Catálogo de tratamientos</h2>
+
+        <div class="filters" role="group" aria-label="Filtrar tratamientos por especialidad">
+          <button class="filter-btn is-active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="filter-btn" type="button" data-filter="medicina-estetica" aria-pressed="false">Medicina estética</button>
+          <button class="filter-btn" type="button" data-filter="dermatologia" aria-pressed="false">Dermatología</button>
+          <button class="filter-btn" type="button" data-filter="aparatologia" aria-pressed="false">Láser y aparatología</button>
+          <button class="filter-btn" type="button" data-filter="cirugia" aria-pressed="false">Cirugía</button>
+          <button class="filter-btn" type="button" data-filter="capilar" aria-pressed="false">Cabello</button>
+          <button class="filter-btn" type="button" data-filter="nutricion" aria-pressed="false">Nutrición y bienestar</button>
+        </div>
+
+        <p class="treatment-count" id="treatmentCount" aria-live="polite">20 tratamientos</p>
+
+        <div class="treatment-grid">
+          <!-- Dermatología estética -->
+          <article class="treatment-card reveal"
+            data-category="dermatologia"
+            data-cat-label="Dermatología estética"
+            data-name="Limpieza facial profunda"
+            data-duration="50 minutos"
+            data-desc="Es el tratamiento de base para casi todo. Primero se prepara la piel con vapor suave, se extraen con cuidado los puntos negros y las impurezas, y se termina con una mascarilla calmante. Sirve para que la piel respire, se vea más limpia y absorba mejor tus cremas."
+            data-benefits="Piel más limpia y luminosa desde el primer día|Menos puntos negros e impurezas|Ayuda a que tus productos de casa funcionen mejor"
+            data-recovery="Puedes volver a tu rutina el mismo día. Es normal notar la piel algo roja durante unas horas.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Dermatología estética</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                50 min
+              </span>
+            </div>
+            <h3>Limpieza facial profunda</h3>
+            <p class="treatment-desc">Una limpieza a fondo para quitar impurezas, puntos negros y células muertas.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="dermatologia"
+            data-cat-label="Dermatología estética"
+            data-name="Hidratación facial intensiva"
+            data-duration="60 minutos"
+            data-desc="Una secuencia de limpieza suave, exfoliación fina y aplicación de activos hidratantes que dejan la piel jugosa y descansada. Es perfecta antes de un evento o como mantenimiento mensual, sobre todo si tienes la piel apagada o con sensación de tirantez."
+            data-benefits="Piel más luminosa y suave al tacto|Alivio de la sensación de tirantez|Efecto buena cara inmediato"
+            data-recovery="Sin recuperación. Puedes maquillarte y hacer vida normal al terminar.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Dermatología estética</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                60 min
+              </span>
+            </div>
+            <h3>Hidratación facial intensiva</h3>
+            <p class="treatment-desc">Recupera el agua y la luz de la piel con una sesión relajante y sin molestias.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="dermatologia"
+            data-cat-label="Dermatología estética"
+            data-name="Peeling químico suave"
+            data-duration="40 minutos"
+            data-desc="Se aplica un líquido que ayuda a que la piel se renueve sola. Con el paso de los días vas viendo una piel más uniforme, con menos manchitas y un tacto más liso. Ajustamos la intensidad a tu piel y a lo que aguantes cómodamente."
+            data-benefits="Aclara manchas leves y marcas de acné|Mejora la textura y los poros|Favorece un aspecto más uniforme"
+            data-recovery="Puede aparecer descamación ligera entre 2 y 5 días. Conviene usar protector solar a diario.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Dermatología estética</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                40 min
+              </span>
+            </div>
+            <h3>Peeling químico suave</h3>
+            <p class="treatment-desc">Renueva la capa más externa de la piel para mejorar manchas, marcas y textura.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="dermatologia"
+            data-cat-label="Dermatología estética"
+            data-name="Microneedling (inducción de colágeno)"
+            data-duration="45 minutos"
+            data-desc="Con un cabezal de agujas muy finas se hacen microperforaciones controladas. La piel responde creando su propio colágeno, lo que mejora la firmeza, las cicatrices de acné y las líneas finas. Antes se aplica crema anestésica para que sea cómodo."
+            data-benefits="Mejora la firmeza y la textura|Suaviza cicatrices de acné y líneas finas|Reduce poros dilatados"
+            data-recovery="Enrojecimiento tipo quemadura solar durante 24-48 horas. Evita maquillaje y sol directo ese tiempo.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Dermatología estética</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                45 min
+              </span>
+            </div>
+            <h3>Microneedling</h3>
+            <p class="treatment-desc">Microperforaciones muy finas que animan a la piel a repararse y producir colágeno.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <!-- Medicina estética -->
+          <article class="treatment-card reveal"
+            data-category="medicina-estetica"
+            data-cat-label="Medicina estética"
+            data-name="Toxina botulínica (bótox)"
+            data-duration="30 minutos"
+            data-desc="Se aplican unas microinyecciones muy pequeñas en el músculo que arruga la zona. Al relajarlo, la arruga se suaviza sin que la cara pierda expresión. No rellena la arruga: lo que hace es que el músculo deje de marcarla tanto."
+            data-benefits="Suaviza arrugas de frente, entrecejo y patas de gallo|Efecto natural si se ajusta la dosis|Resultado visible a los 3-7 días"
+            data-recovery="Sin baja. Evita ejercicio intenso y no te tumbes las primeras 4 horas. Dura entre 3 y 5 meses.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Medicina estética</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                30 min
+              </span>
+            </div>
+            <h3>Toxina botulínica (bótox)</h3>
+            <p class="treatment-desc">Relaja el músculo que forma las arrugas de la frente y los ojos. El resultado se nota a los días.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="medicina-estetica"
+            data-cat-label="Medicina estética"
+            data-name="Rellenos de ácido hialurónico"
+            data-duration="45 minutos"
+            data-desc="El ácido hialurónico es una sustancia gelatinosa que existe de forma natural en la piel. Se inyecta en zonas concretas para dar volumen (labios, pómulos) o rellenar surcos. Se puede adaptar la cantidad para un resultado sutil o más marcado."
+            data-benefits="Labios o pómulos con más volumen y forma|Surcos y ojeras más suaves|Resultado inmediato y reversible"
+            data-recovery="Puede haber hinchazón o algún moratón los primeros días. Se puede maquillar a las 24 horas.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Medicina estética</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                45 min
+              </span>
+            </div>
+            <h3>Rellenos de ácido hialurónico</h3>
+            <p class="treatment-desc">Devuelve volumen o rellena surcos con una sustancia que tu cuerpo ya tiene.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="medicina-estetica"
+            data-cat-label="Medicina estética"
+            data-name="Hilos tensores"
+            data-duration="60 minutos"
+            data-desc="Se colocan unos hilos reabsorbibles bajo la piel que sujetan los tejidos y estimulan el colágeno. El efecto es un leve levantamiento, sobre todo en óvalo facial y cuello. No sustituye a una cirugía, pero es una opción intermedia."
+            data-benefits="Efecto lifting ligero en óvalo y cuello|Estimula el colágeno de la zona|Sin cicatrices visibles"
+            data-recovery="Puede haber tirantez y algún hematoma 2-3 días. Evita gestos fuertes y masajes faciales las primeras semanas.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Medicina estética</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                60 min
+              </span>
+            </div>
+            <h3>Hilos tensores</h3>
+            <p class="treatment-desc">Hilos finos que sostienen la piel y dan un efecto lifting suave sin operar.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="medicina-estetica"
+            data-cat-label="Medicina estética"
+            data-name="Mesoterapia facial (vitaminas)"
+            data-duration="30 minutos"
+            data-desc="Se aplican pequeñas cantidades de vitaminas, minerales o ácido hialurónico fluido en la superficie de la piel. La idea es darle un extra de nutrición y luminosidad a pieles cansadas. Se suele hacer en varias sesiones separadas."
+            data-benefits="Piel más luminosa y descansada|Mejora la hidratación desde dentro|Aporta vitaminas directamente a la piel"
+            data-recovery="Microgranitos o rojez leve que desaparecen en 24 horas.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Medicina estética</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                30 min
+              </span>
+            </div>
+            <h3>Mesoterapia facial</h3>
+            <p class="treatment-desc">Microinyecciones de vitaminas y activos para revitalizar la piel desde dentro.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <!-- Aparatología -->
+          <article class="treatment-card reveal"
+            data-category="aparatologia"
+            data-cat-label="Aparatología y láser"
+            data-name="Láser de rejuvenecimiento"
+            data-duration="45 minutos"
+            data-desc="El láser trabaja sobre la capa superficial de la piel para renovarla. Ayuda con manchas, rojeces y pérdida de luminosidad. Se ajusta la potencia según tu piel y se protege la zona. Es un tratamiento progresivo: se nota más al acumular sesiones."
+            data-benefits="Aclara manchas y unifica el tono|Mejora rojeces y pequeñas venitas|Piel más firme y luminosa con las sesiones"
+            data-recovery="Rojez pasajera de unas horas. Usa protector solar alto a diario.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Aparatología y láser</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                45 min
+              </span>
+            </div>
+            <h3>Láser de rejuvenecimiento</h3>
+            <p class="treatment-desc">Luz que mejora manchas, rojeces y firmeza con sesiones cortas.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="aparatologia"
+            data-cat-label="Aparatología y láser"
+            data-name="Depilación láser"
+            data-duration="20-40 minutos"
+            data-desc="El láser actúa sobre el pigmento del vello y lo debilita. Necesita varias sesiones porque el vello crece en ciclos. La mayoría de personas nota menos cantidad y más fino desde las primeras sesiones. Se puede hacer en casi todo el cuerpo."
+            data-benefits="Menos vello y más fino con cada sesión|Evita la irritación del afeitado o la cera|Resultados duraderos con mantenimiento"
+            data-recovery="Rojez leve y algún granito los primeros días. Evita sol y piscina 48 horas.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Aparatología y láser</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                20-40 min
+              </span>
+            </div>
+            <h3>Depilación láser</h3>
+            <p class="treatment-desc">Reduce el vello de forma progresiva y duradera, sin irritar la piel.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="aparatologia"
+            data-cat-label="Aparatología y láser"
+            data-name="Radiofrecuencia facial y corporal"
+            data-duration="45 minutos"
+            data-desc="Un cabezal emite calor controlado en las capas profundas de la piel. Ese calor estimula el colágeno y la piel se ve más firme y tensa. Es cómodo, tipo masaje caliente, y no necesita recuperación."
+            data-benefits="Piel más firme y tensa|Mejora la flacidez leve de rostro, cuello o abdomen|Sensación de masaje relajante"
+            data-recovery="Sin recuperación. Puedes hacer vida normal al terminar.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Aparatología y láser</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                45 min
+              </span>
+            </div>
+            <h3>Radiofrecuencia</h3>
+            <p class="treatment-desc">Calor profundo que tensa la piel y mejora la flacidez sin agujas.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="aparatologia"
+            data-cat-label="Aparatología y láser"
+            data-name="Presoterapia"
+            data-duration="40 minutos"
+            data-desc="Te colocas unos manguitos que se inflan y desinflan por zonas, como un masaje que empuja la linfa. Se usa para piernas cansadas, retención de líquidos y como complemento tras cirugía o deporte. Es muy relajante."
+            data-benefits="Piernas más ligeras y menos hinchadas|Mejora la circulación y el drenaje|Sensación de descanso inmediato"
+            data-recovery="Sin recuperación. Se puede combinar con otras sesiones.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Aparatología y láser</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                40 min
+              </span>
+            </div>
+            <h3>Presoterapia</h3>
+            <p class="treatment-desc">Masaje con presión de aire que activa la circulación y reduce la hinchazón.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <!-- Cabello -->
+          <article class="treatment-card reveal"
+            data-category="capilar"
+            data-cat-label="Tricología y cabello"
+            data-name="Mesoterapia capilar y PRP"
+            data-duration="45 minutos"
+            data-desc="Se aplican microinyecciones en el cuero cabelludo con vitaminas, minerales y, en el caso del PRP, con factores de crecimiento obtenidos de tu propia sangre. El objetivo es reforzar el folículo y frenar la caída. Se suele hacer un ciclo de sesiones."
+            data-benefits="Frena la caída y mejora la densidad|Cabello más fuerte y con más cuerpo|Tratamiento natural con tu propia sangre (PRP)"
+            data-recovery="Molestia leve en el cuero cabelludo unas horas. No lavar el pelo hasta 24 horas después.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Tricología y cabello</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                45 min
+              </span>
+            </div>
+            <h3>Mesoterapia capilar y PRP</h3>
+            <p class="treatment-desc">Vitaminas y factores de crecimiento que estimulan el cabello desde la raíz.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="capilar"
+            data-cat-label="Tricología y cabello"
+            data-name="Diagnóstico de la caída del cabello"
+            data-duration="40 minutos"
+            data-desc="La caída puede deberse a hormonas, estrés, alimentación o genética. En consulta revisamos tu historial, tu cuero cabelludo y, si hace falta, pruebas. A partir de ahí proponemos un plan realista, que puede combinar tratamiento en clínica y cambios en casa."
+            data-benefits="Sabrás qué está causando la caída|Plan adaptado a tu tipo de cabello|Seguimiento para ver si funciona"
+            data-recovery="No es un tratamiento invasivo. Sin recuperación.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Tricología y cabello</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                40 min
+              </span>
+            </div>
+            <h3>Diagnóstico de la caída</h3>
+            <p class="treatment-desc">Primero entendemos por qué se cae tu pelo; después elegimos qué hacer.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <!-- Cirugía -->
+          <article class="treatment-card reveal"
+            data-category="cirugia"
+            data-cat-label="Cirugía plástica"
+            data-name="Aumento de pecho"
+            data-duration="2 horas + recuperación"
+            data-desc="Se coloca un implante detrás del músculo o de la glándula mamaria para aumentar el volumen o corregir la forma. La elección del tamaño y el tipo de implante se hace contigo en consulta, viendo qué encaja con tu cuerpo. Requiere quirófano y anestesia."
+            data-benefits="Aumenta el volumen y mejora la forma|Resultado permanente con revisión periódica|Plan personalizado según tu cuerpo"
+            data-recovery="Unas 2-3 semanas de reposo relativo y sujetador especial. Deporte intenso a partir de 6-8 semanas.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Cirugía plástica</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                2 h +
+              </span>
+            </div>
+            <h3>Aumento de pecho</h3>
+            <p class="treatment-desc">Una operación para aumentar el tamaño o mejorar la forma del pecho con implantes.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="cirugia"
+            data-cat-label="Cirugía plástica"
+            data-name="Lipoescultura"
+            data-duration="2-3 horas + recuperación"
+            data-desc="Se aspira grasa de zonas concretas (abdomen, flancos, muslos) y se puede reutilizar para dar volumen en otras zonas. No es un tratamiento para perder peso, sino para cambiar la forma. Necesita faja y cuidados durante varias semanas."
+            data-benefits="Remodela la silueta en zonas rebeldes|Puede reutilizar la grasa para dar volumen|Resultado visible cuando baja la hinchazón"
+            data-recovery="Faja compresiva y reposo relativo 2-3 semanas. Hinchazón que mejora en 1-2 meses.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Cirugía plástica</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                2-3 h
+              </span>
+            </div>
+            <h3>Lipoescultura</h3>
+            <p class="treatment-desc">Retira grasa localizada y remodela la silueta de forma más armoniosa.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="cirugia"
+            data-cat-label="Cirugía plástica"
+            data-name="Blefaroplastia (párpados)"
+            data-duration="1-2 horas"
+            data-desc="Es una operación pequeña que quita la piel sobrante y, si hace falta, las bolsas de grasa de los párpados. La mirada se ve más descansada y abierta. Se puede hacer en un ojo o en los dos y con anestesia local y sedación."
+            data-benefits="Mirada más despejada y descansada|Corrige párpados caídos y bolsas|Cicatriz oculta en el pliegue del párpado"
+            data-recovery="Moratón e hinchazón 1-2 semanas. Se puede volver al trabajo en unos 7-10 días.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Cirugía plástica</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                1-2 h
+              </span>
+            </div>
+            <h3>Blefaroplastia</h3>
+            <p class="treatment-desc">Retira el exceso de piel y las bolsas de los párpados para abrir la mirada.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="cirugia"
+            data-cat-label="Cirugía plástica"
+            data-name="Rinoplastia"
+            data-duration="2-3 horas"
+            data-desc="Se modifica el hueso y el cartílago de la nariz para corregir un caballete, una punta caída o un tamaño que no te gusta. También puede mejorar la respiración si hay desviación. El plan se diseña contigo y con fotos para que el resultado sea natural."
+            data-benefits="Mejora la armonía de la nariz con el rostro|Puede corregir problemas de respiración|Resultado definitivo"
+            data-recovery="Férula 1 semana, hinchazón que baja en semanas. Deporte a partir de 4-6 semanas.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Cirugía plástica</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                2-3 h
+              </span>
+            </div>
+            <h3>Rinoplastia</h3>
+            <p class="treatment-desc">Cambia la forma o el tamaño de la nariz buscando armonía con tu cara.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <!-- Nutrición y bienestar -->
+          <article class="treatment-card reveal"
+            data-category="nutricion"
+            data-cat-label="Nutrición y bienestar"
+            data-name="Plan de nutrición personalizado"
+            data-duration="60 minutos"
+            data-desc="Analizamos tus hábitos, gustos y objetivos para diseñar un plan que puedas mantener. No se trata de pasar hambre, sino de comer mejor sin renunciar a tu vida social. Incluye seguimiento para ajustar lo que haga falta."
+            data-benefits="Plan adaptado a tu rutina y tus gustos|Mejor energía y relación con la comida|Seguimiento para mantener resultados"
+            data-recovery="Sin recuperación.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Nutrición y bienestar</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                60 min
+              </span>
+            </div>
+            <h3>Plan de nutrición personalizado</h3>
+            <p class="treatment-desc">Un plan de alimentación hecho para ti, sin dietas imposibles.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+
+          <article class="treatment-card reveal"
+            data-category="nutricion"
+            data-cat-label="Nutrición y bienestar"
+            data-name="Drenaje linfático manual"
+            data-duration="60 minutos"
+            data-desc="Un masaje muy suave que sigue el recorrido de la linfa para favorecer el drenaje. Se usa para retención de líquidos, piernas cansadas y después de cirugías. Es relajante y se puede combinar con presoterapia."
+            data-benefits="Reduce la sensación de hinchazón|Piernas más ligeras|Ayuda en la recuperación postoperatoria"
+            data-recovery="Sin recuperación.">
+            <div class="treatment-top">
+              <span class="treatment-tag">Nutrición y bienestar</span>
+              <span class="treatment-time">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                60 min
+              </span>
+            </div>
+            <h3>Drenaje linfático manual</h3>
+            <p class="treatment-desc">Masaje suave que ayuda a eliminar líquidos y sentirte más ligera.</p>
+            <button class="card-link" type="button" data-open>Ver detalle</button>
+          </article>
+        </div>
+
+        <div class="filters-note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+          <p>Los tiempos son orientativos y cada persona necesita un plan distinto. La información de esta página no sustituye una consulta médica: el profesional que te asignemos evaluará tu caso, te explicará qué es lo más adecuado para ti y qué resultados son realistas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container reveal">
+        <p class="eyebrow">¿Te ayuda hablar con alguien?</p>
+        <h2>Te orientamos y te asignamos un profesional</h2>
+        <p>Cuéntanos qué te interesa y en qué ciudad y país estás. La central resolverá tus dudas sin compromiso y te pondrá en contacto con el especialista adecuado, estés en Bolivia o en cualquier país de Sudamérica.</p>
+        <div class="cta-actions">
+          <a class="btn btn--accent" href="contacto.html#reservar">Solicitar un profesional</a>
+          <a class="btn btn--ghost-light" href="https://wa.me/59171234567" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de detalle de tratamiento -->
+  <div class="modal" id="treatmentModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-overlay"></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" aria-label="Cerrar detalle del tratamiento">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <p class="modal-cat" id="modalCat"></p>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-meta" id="modalMeta"></p>
+      <p id="modalDesc"></p>
+      <h4>Qué puedes esperar</h4>
+      <ul id="modalBenefits"></ul>
+      <div id="modalRecoveryBox">
+        <h4>Ten en cuenta</h4>
+        <p id="modalRecovery"></p>
+      </div>
+      <p class="modal-note">La información es orientativa y no sustituye una consulta médica. Los resultados varían según cada persona.</p>
+      <div class="modal-actions">
+        <a class="btn btn--primary btn--sm" id="modalCta" href="contacto.html#reservar">Solicitar un profesional</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <span class="logo-text">
+              <span class="logo-name">Aurea</span>
+              <span class="logo-sub">Red de salud estética</span>
+            </span>
+          </a>
+          <p>El punto de encuentro entre pacientes y profesionales cualificados de la salud estética. Te orientamos y te asignamos al especialista adecuado.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram de Aurea">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook de Aurea">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.6l.4-3h-3V9.1c0-.9.3-1.5 1.6-1.5h1.5V4.9c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4V11H8v3h2.4v7h3.1z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Explora</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="especialidades.html">Especialidades</a></li>
+            <li><a href="tratamientos.html">Tratamientos</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Especialidades</h3>
+          <ul class="footer-links">
+            <li><a href="tratamientos.html?filtro=medicina-estetica">Medicina estética</a></li>
+            <li><a href="tratamientos.html?filtro=dermatologia">Dermatología estética</a></li>
+            <li><a href="tratamientos.html?filtro=cirugia">Cirugía plástica</a></li>
+            <li><a href="tratamientos.html?filtro=capilar">Tricología y cabello</a></li>
+            <li><a href="tratamientos.html?filtro=nutricion">Nutrición y bienestar</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Central de atención</h3>
+          <ul class="footer-contact">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <span>Atención en Bolivia y Sudamérica</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v2.5a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 3.7 2 2 0 0 1 4.1 1.5h2.5a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.7 9.2a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              <a href="tel:+59171234567">+591 712 34567</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <a href="mailto:hola@aureaestetica.bo">hola@aureaestetica.bo</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>L-V 9:00–20:00 · Sáb 10:00–14:00</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Aurea Red de Salud Estética. Todos los derechos reservados.</p>
+        <p class="footer-legal">
+          <a href="#">Aviso legal</a>
+          <a href="#">Política de privacidad</a>
+          <a href="#">Cookies</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/59171234567" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.3A10 10 0 1 0 12 2z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
